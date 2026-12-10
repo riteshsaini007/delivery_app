@@ -11,12 +11,15 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   final TextEditingController _phoneController = TextEditingController();
 
-  // Dummy Login (Baad me Firebase OTP lagayenge)
+  // Login function
   void _loginWithPhone() {
     if (_phoneController.text.length == 10) {
+      // Dashboard me mobile number pass karo
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const DashboardScreen()),
+        MaterialPageRoute(
+          builder: (context) => DashboardScreen(mobile: _phoneController.text),
+        ),
       );
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -25,11 +28,14 @@ class _LoginScreenState extends State<LoginScreen> {
     }
   }
 
-  // Dummy Google Login
+  // Dummy Google Login (Abhi ke liye test number pass kar rahe hain)
   void _loginWithGoogle() {
+    // Test ke liye direct database wala number daal diya hai
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) => const DashboardScreen()),
+      MaterialPageRoute(
+        builder: (context) => const DashboardScreen(mobile: '6396781135'),
+      ),
     );
   }
 
