@@ -7,8 +7,8 @@ void main() async {
   
   // Yahan apni Supabase API keys daalo
   await Supabase.initialize(
-    url: 'YAHAN_APNA_PROJECT_URL_PASTE_KARO', 
-    anonKey: 'YAHAN_APNI_ANON_KEY_PASTE_KARO',
+    url: 'https://epbeuchufxpmszxiykpk.supabase.co',  // <-- /rest/v1/ HATA DO
+    anonKey: 'sb_publishable_g88NhsV3zOVOBq_I4JeuGQ_cdjq_TyM', 
   );
   
   runApp(const MyApp());
